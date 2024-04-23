@@ -1,4 +1,3 @@
-# API Documentation
 This document outlines the usage of the APIs for creating and verifying accounts within our system. Each endpoint is detailed with required parameters, expected responses, and potential error codes.
 
 ## Endpoints
