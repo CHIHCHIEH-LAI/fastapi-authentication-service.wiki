@@ -1,4 +1,3 @@
-# Running App with Docker Compose
 This guide explains how to use Docker Compose to run a containerized application with separate MySQL database service. The application and database services are defined in the [docker-compose.yml](https://github.com/CHIHCHIEH-LAI/fastapi-authentication-service/blob/main/docker-compose.yml) file.
 
 ## Prerequisites
