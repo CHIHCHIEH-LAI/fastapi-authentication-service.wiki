@@ -1,7 +1,7 @@
 This document outlines the usage of the APIs for creating and verifying accounts within our system. Each endpoint is detailed with required parameters, expected responses, and potential error codes.
 
-## Endpoints
-### Create Account
+# Endpoints
+## Create Account
 - URL: `/create_account`
 - Method: `POST`
 - Description: Creates a new user account
@@ -51,7 +51,7 @@ curl -X POST http://localhost/create_account \
     -d '{"username": "newuser", "password": "securePassword123"}'
 ```
 
-### Verify Account
+## Verify Account
 - URL: `/verify_account`
 - Method: `POST`
 - Description: Verifies user login credentials.
@@ -117,13 +117,13 @@ curl -X POST http://localhost/verify_account \
     -d '{"username": "newuser", "password": "securePassword123"}'
 ```
 
-## Models
-### Account
+# Models
+## Account
 Fields:
 - `username`: Must be between 3 and 32 characters long.
 - `password`: Must be between 8 and 32 characters long and include at least one lowercase letter, one uppercase letter and one number.
 
-## Error Codes
+# Error Codes
 - `401 Unauthorized`: Credentials provided are incorrect.
 - `404 Not Found`: Specified resource was not found
 - `409 Conflict`: Resource conflict, such as an existing username.
