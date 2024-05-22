@@ -10,6 +10,7 @@ To run infrastrature configuration
 terraform init
 terraform plan -var-file="secrets.tfvars"
 terraform apply -var-file="secrets.tfvars"
+ssh -o 'IdentitiesOnly yes' -i "tutorial_kp.pem" ubuntu@$(terraform output -raw web_public_dns)
 ```
 
 ### Resource
