@@ -1,6 +1,7 @@
 ### Diagram
 - EC2 + RDS
 ![EC2_RDS_diagram](https://github.com/CHIHCHIEH-LAI/fastapi-authentication-service/blob/main/imgs/EC2_RDS_diagram.png)
+- App Runner + RDS
 - ECS + RDS
 - EKS + RDS
 
